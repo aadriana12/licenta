@@ -1,0 +1,27 @@
+# Dependențe
+node_modules/
+dist/
+build/
+
+# Variabile de mediu
+.env
+.env.local
+.env.production
+
+# Fișiere OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Loguri
+*.log
+npm-debug.log*
+
+# Teste
+coverage/
+
+# Volume Docker
+pgdata/
